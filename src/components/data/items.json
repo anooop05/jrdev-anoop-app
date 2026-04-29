@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "blue",
+        "price": 100,
+        "imgUrl": "/imgs/blue.jpg"
+    },
+    {
+        "id": 2,
+        "name": "red",
+        "price": 100,
+        "imgUrl": "/imgs/red.jpg"
+    },
+    {
+        "id": 3,
+        "name": "yellow",
+        "price": 100,
+        "imgUrl": "/imgs/yellow.jpg"
+    },
+    {
+        "id": 4,
+        "name": "black",
+        "price": 100,
+        "imgUrl": "/imgs/black.jpg"
+    },
+    {
+        "id": 5,
+        "name": "orange",
+        "price": 100,
+        "imgUrl": "/imgs/orange.jpg"
+    },
+    {
+        "id": 6,
+        "name": "green",
+        "price": 100,
+        "imgUrl": "/imgs/green.jpg"
+    }
+]
